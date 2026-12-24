@@ -1,5 +1,5 @@
 """Let's clean up the data """
-import config
+import claimguard.src.config as config
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.impute import SimpleImputer
 from sklearn.compose import ColumnTransformer
@@ -22,7 +22,7 @@ def build_preprocessor(df:pd.DataFrame):
     ),
     categorical_pipeline = Pipeline(
         steps=[
-                ("imputer", SimpleImputer(strategy="most_frequent") )
+                ("imputer", SimpleImputer(strategy="most_frequent")),
                 ("encode", OneHotEncoder(handle_unknown="ignore"))
         ]
     )
