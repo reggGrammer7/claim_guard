@@ -1,5 +1,5 @@
 """Let's clean up the data """
-import claimguard.src.config as config
+import src.config as config
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.impute import SimpleImputer
 from sklearn.compose import ColumnTransformer
@@ -16,7 +16,7 @@ def build_preprocessor(df:pd.DataFrame):
     """Defining the columns to transfer"""
     numeric_pipeline = Pipeline(
         steps=[
-                ("imputer", SimpleImputer(strategy="median") )
+                ("imputer", SimpleImputer(strategy="median")), 
                 ("scaler", StandardScaler())
         ]
     ),

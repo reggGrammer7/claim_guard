@@ -1,7 +1,7 @@
 # creating the data
 import numpy as np 
 import pandas as pd
-from claimguard import config
+from src import config
 
 def make_data(n_row:int = 5000, seed: int = config.random_state) -> pd.DataFrame:
 
@@ -55,6 +55,6 @@ def make_data(n_row:int = 5000, seed: int = config.random_state) -> pd.DataFrame
 
         }
     )
-        
+    
 
     

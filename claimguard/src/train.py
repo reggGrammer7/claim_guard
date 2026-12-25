@@ -4,9 +4,9 @@ from sklearn.linear_model import LinearRegression, ridge_regression, Lasso
 from sklearn.model_selection import cross_validate, StratifiedKFold
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import FunctionTransformer
-from claimguard import config
-from claimguard.src.features import add_features
-from claimguard.preprocessing import build_preprocessor
+from src import config
+from src.features import add_features
+from src.preprocessing import build_preprocessor
 
 def get_candidate_models():
     return {
